@@ -2,7 +2,7 @@
 * HTTP service
 
 ##Test how?
-* using JMeter?
+* [[using JMeter? | usingJMeter]]
 
 ##View what?
 * individual
