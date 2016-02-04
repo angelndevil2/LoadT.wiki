@@ -6,7 +6,7 @@ currently planning stage. no working code.
 
 ###operation flow
 
-Main : set Options -> LoadManager : prepare test -> 
+Main : set Options -> LoadManager : prepare test -> perform test -> Result View -> Result Saver
 ***
 
 ### [[LoadManager]]
