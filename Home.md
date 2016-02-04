@@ -2,47 +2,30 @@ Welcome to the LoadT wiki!
 
 currently planning stage. no working code.
 
-* [[Plan | plan]]
+[Plan | plan]]
 
 ***
 
-* [[LoadManager | LoadManager]]
+[[LoadManager | LoadManager]]
 
 ***
 
-* Options
-    * [[HTTP options| HttpOptions]]
+Options
 
-    * LoopCount
-
-    * Save file
-
-    * Progress and/or Result Viewer type
-
-    * Result collecting type
-
-        * every sample
-
-        * statistical
+* [[HTTP options| HttpOptions]]
+* LoopCount
+* Save file
+* Progress and/or Result Viewer type
+* Result collecting type
+    * every sample
+    * statistical
 
 ***
 
-* Collected data
+Collected data
 
-    * each sample
+* each sample ([[data fields | SampleData]])
+* statistic data ([[data fields | StatisticData]])
 
-        * responseCode
-
-        * timeStamp
-
-        * elapsedTime
-
-        * cpuBusy
-
-        * total active threads number
-
-    * statistic data
-
-        need calculating and storage for calculated result.
-        [[data fields | StatisticData]]
+    need calculating and storage for calculated result.
         
