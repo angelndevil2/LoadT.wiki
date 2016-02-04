@@ -44,5 +44,5 @@ currently planning stage. no working code.
     * statistic data
 
         need calculating and storage for calculated result.
-        [[data fields | StatiscticData]]
+        [[data fields | StatisticData]]
         
