@@ -21,6 +21,8 @@ Main : set Options -> LoadManager : prepare test -> perform test -> ProgressView
 
 ### [[LoadManager]]
 
+Interface for real engine(eg.JMeter).
+
 ***
 ### [[ProgressViewer]]
 
