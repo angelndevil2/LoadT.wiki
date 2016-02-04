@@ -2,7 +2,16 @@ Welcome to the LoadT wiki!
 
 currently planning stage. no working code.
 
-[[Plan | plan]]
+## [[Plan | plan]]
+
+for now
+* one sort of sampler = [[HttpSampler]]
+* one thread group = collection of sampler
+* one loop controller = loop count
+* console viewer
+* local file saver
+
+***
 
 ###operation flow
 
