@@ -25,6 +25,12 @@ currently planning stage. no working code.
 
     * each sample
 
+        * responseCode
+
+        * timeStamp
+
+        * elapsedTime
+
     * statistic data
 
         * timestamp
