@@ -1,1 +1,3 @@
-# HTTP Otions
+* keep alive
+
+* follow redirect
