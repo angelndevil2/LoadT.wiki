@@ -5,6 +5,7 @@ currently planning stage. no working code.
 ## [[Plan | plan]]
 
 for now
+* one [[LoadManager]] type = JMeter
 * one sort of sampler = [[HttpSampler]]
 * one thread group = collection of sampler
 * one loop controller = loop count
