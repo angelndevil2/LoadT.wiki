@@ -4,7 +4,11 @@ currently planning stage. no working code.
 
 * [[Plan | plan]]
 
+***
+
 * [[LoadManager | LoadManager]]
+
+***
 
 * Options
     * [[HTTP options| HttpOptions]]
@@ -21,6 +25,8 @@ currently planning stage. no working code.
 
         * statistical
 
+***
+
 * Collected data
 
     * each sample
@@ -30,6 +36,10 @@ currently planning stage. no working code.
         * timeStamp
 
         * elapsedTime
+
+        * cpuBusy
+
+        * total active threads number
 
     * statistic data
 
