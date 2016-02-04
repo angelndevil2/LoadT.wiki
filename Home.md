@@ -2,4 +2,4 @@ Welcome to the LoadT wiki!
 
 currently planning stage. no working code.
 
-[[plan | plan]]
+* [[plan | plan]]
