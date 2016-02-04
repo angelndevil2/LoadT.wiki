@@ -26,9 +26,10 @@ currently planning stage. no working code.
     * each sample
 
     * statistic data
+
         * timestamp
 
-        * #Samples
+        * \#Samples
 
         * Average response time
 
