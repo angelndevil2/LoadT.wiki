@@ -1,5 +1,6 @@
 Welcome to the LoadT wiki!
 
+[[plan | plan]]
 #plan
 
 currently planning stage. no working code.
