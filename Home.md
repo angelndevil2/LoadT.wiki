@@ -4,13 +4,16 @@ currently planning stage. no working code.
 
 [[Plan | plan]]
 
+###operation flow
+
+Main : set Options -> LoadManager : prepare test -> 
 ***
 
-[[LoadManager | LoadManager]]
+### [[LoadManager]]
 
 ***
 
-Options
+###Options
 
 * [[HTTP options| HttpOptions]]
 * LoopCount
@@ -22,7 +25,7 @@ Options
 
 ***
 
-Collected data
+###Collected data
 
 * each sample ([[data fields | SampleData]])
 * statistic data ([[data fields | StatisticData]])
