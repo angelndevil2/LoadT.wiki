@@ -2,8 +2,27 @@ Welcome to the LoadT wiki!
 
 currently planning stage. no working code.
 
-* [[plan | plan]]
+* [[Plan | plan]]
 
 * [[LoadManager | LoadManager]]
 
-* [[HTTP options| HttpOptions]]
+* Options
+    * [[HTTP options| HttpOptions]]
+
+    * LoopCount
+
+    * Save file
+
+    * Progress and/or Result Viewer type
+
+    * Result collecting type
+
+        * every sample
+
+        * statistical
+
+* Collected data
+
+    * each sample
+
+    * statistic data
