@@ -1,7 +1,3 @@
-#plan
-
-currently planning stage. no working code.
-
 ##Test what?
 * HTTP service
 
