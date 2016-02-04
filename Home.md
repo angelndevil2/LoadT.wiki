@@ -14,7 +14,7 @@ for now
 
 ***
 
-###operation flow
+###Operation flow
 
 Main : set Options -> LoadManager : prepare test -> perform test -> ProgressViewer and/or ResultViewer -> ResultSaver
 ***
