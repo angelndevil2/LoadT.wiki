@@ -1,5 +1,6 @@
 ##Test what?
 * HTTP service
+    * use [[HTTPSampler | HttpSampler]]
 
 ##Test how?
 * [[using JMeter? | usingJMeter]]
