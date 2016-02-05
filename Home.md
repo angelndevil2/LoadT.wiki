@@ -16,7 +16,7 @@ for now
 
 ###Operation flow
 
-Main : set Options -> LoadManager : prepare test -> perform test -> ProgressViewer and/or ResultViewer -> Calculator -> StatisticResultViewer - > ResultSaver
+Main : set Options -> LoadManager : prepare test -> perform test -> ProgressViewer [and/or ResultViewer -> Calculator -> StatisticResultViewer ]-> ResultSaver
 
 ***
 
@@ -29,15 +29,14 @@ Interface for real engine(eg.JMeter), can have multiple ProgressViewers & mutipl
 ### [[ResultViewer]]
 
 Interface for real result viewer, can have multiple ResultSavers.
-Simple console viewer is considered.
+Simple console viewer is being considered.
 
 ***
 
 ### [[ProgressViewer]]
 
 Interface for real progress viewer, can be progress percentage viewer or n/N type viewer.
-This might not be real viewer, just return value for other use.
-Considered for web front end.
+This might not be real viewer, just return value for other use(eg. web front end).
 
 ***
 
