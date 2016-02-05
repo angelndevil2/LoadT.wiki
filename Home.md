@@ -59,7 +59,7 @@ For statistical data calculation. May be CPU-intensive, separate thread.
 
 ###Options
 
-These are stored in [[LoadTContext]]
+These are stored in [[Context]]
 
 * [[HTTP options| HttpOptions]]
 * LoopCount, dafault 1
