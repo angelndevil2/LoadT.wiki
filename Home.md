@@ -4,9 +4,10 @@ currently planning stage. no working code. just think for now.
 
 ## [[Plan | plan]]
 
+for now
+
 One LoadT can have only one LoadManager instance.
 
-for now
 * one [[LoadManager]] type = JMeter
 * one sort of sampler = [[HttpSampler]]
 * one thread group = collection of sampler
