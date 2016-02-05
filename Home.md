@@ -4,7 +4,7 @@ currently planning stage. no working code. just think for now.
 
 ## [[Plan | plan]]
 
-LoadT is singleton and can have only one LoadManager instance.
+One LoadT can have only one LoadManager instance.
 
 for now
 * one [[LoadManager]] type = JMeter
