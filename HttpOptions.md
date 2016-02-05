@@ -1,3 +1,3 @@
-* keep alive
+* keep alive, default false
 
-* follow redirect
+* follow redirect, default false
