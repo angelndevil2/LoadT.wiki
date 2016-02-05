@@ -62,7 +62,7 @@ For statistical data calculation. May be CPU-intensive, separate thread.
 * Progress and/or Result Viewer type, default no viewers
 * [[ResultCollectingType]]
     * every sample
-    * statistical
+    * statistical, default
 
 ***
 
