@@ -16,7 +16,7 @@ for now
 
 ###Operation flow
 
-Main : set Options -> LoadManager : prepare test -> perform test -> ProgressViewer and/or ResultViewer -> ResultSaver
+Main : set Options -> LoadManager : prepare test -> perform test -> ProgressViewer and/or ResultViewer -> Calculator -> StatisticResultViewer - > ResultSaver
 
 ***
 
@@ -45,9 +45,12 @@ Considered for web front end.
 
 Local file, remote server (for distributed testing), db.
 
+***
+
 ### [[Calculator]]
 
-For Statistical data calculation. May be CPU-intensive, separate thread.
+For statistical data calculation. May be CPU-intensive, separate thread.
+
 ***
 
 ###Options
