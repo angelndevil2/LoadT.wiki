@@ -60,7 +60,7 @@ For statistical data calculation. May be CPU-intensive, separate thread.
 * LoopCount, dafault 1
 * [[Save options| SaveOptions]], default no savers
 * Progress and/or Result Viewer type, default no viewers
-* Result collecting type
+* [[ResultCollectingType]]
     * every sample
     * statistical
 
