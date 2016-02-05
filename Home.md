@@ -58,8 +58,8 @@ For statistical data calculation. May be CPU-intensive, separate thread.
 
 * [[HTTP options| HttpOptions]]
 * LoopCount, dafault 1
-* [[Save options| SaveOptions]], default no save
-* Progress and/or Result Viewer type
+* [[Save options| SaveOptions]], default no savers
+* Progress and/or Result Viewer type, default no viewers
 * Result collecting type
     * every sample
     * statistical
