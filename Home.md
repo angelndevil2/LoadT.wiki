@@ -23,7 +23,7 @@ Main : set Options -> LoadManager : prepare test -> perform test -> ProgressView
 ### [[LoadManager]]
 
 Interface for real engine(eg.JMeter), can have multiple ProgressViewers & mutiple ResultViewers.
-For several sort of real engine, LoadManagerType is needed.
+For several sort of real engines, [[LoadManagerType]] is needed.
 
 ***
 
@@ -31,19 +31,20 @@ For several sort of real engine, LoadManagerType is needed.
 
 Interface for real result viewer, can have multiple ResultSavers.
 Simple console viewer is being considered.
-
+For several sort of viewers, [[ResultViewerType]] is needed.
 ***
 
 ### [[ProgressViewer]]
 
 Interface for real progress viewer, can be progress percentage viewer or n/N type viewer.
 This might not be real viewer, just return value for other use(eg. web front end).
+For several sort of viewers, [[ProgressViewerType]] is needed.
 
 ***
 
 ### [[ResultSaver]]
 
-Local file, remote server (for distributed testing), db.
+Local file, remote server (for distributed testing), db. For several sort of saving place and/or method, [[ResultSaverType]] is needed.
 
 ***
 
@@ -57,7 +58,7 @@ For statistical data calculation. May be CPU-intensive, separate thread.
 
 * [[HTTP options| HttpOptions]]
 * LoopCount, dafault 1
-* Save file
+* [[Save options| SaveOptions]], default local file
 * Progress and/or Result Viewer type
 * Result collecting type
     * every sample
