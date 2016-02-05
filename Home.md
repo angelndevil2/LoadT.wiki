@@ -23,6 +23,7 @@ Main : set Options -> LoadManager : prepare test -> perform test -> ProgressView
 ### [[LoadManager]]
 
 Interface for real engine(eg.JMeter), can have multiple ProgressViewers & mutiple ResultViewers.
+For several sort of real engine, LoadManagerType is needed.
 
 ***
 
@@ -55,7 +56,7 @@ For statistical data calculation. May be CPU-intensive, separate thread.
 ###Options
 
 * [[HTTP options| HttpOptions]]
-* LoopCount
+* LoopCount, dafault 1
 * Save file
 * Progress and/or Result Viewer type
 * Result collecting type
