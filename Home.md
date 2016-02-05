@@ -28,7 +28,8 @@ Interface for real engine(eg.JMeter), can have multiple ProgressViewers & mutipl
 
 ### [[ResultViewer]]
 
-Interface for real result viewer, can have multiple ResultSavers
+Interface for real result viewer, can have multiple ResultSavers.
+Simple console viewer is considered.
 
 ***
 
@@ -40,16 +41,13 @@ Considered for web front end.
 
 ***
 
-### [[ResultViewer]]
-
-Simple console viewer is considered.
-
-***
-
 ### [[ResultSaver]]
 
 Local file, remote server (for distributed testing), db.
 
+### [[Calculator]]
+
+For Statistical data calculation. May be CPU-intensive, separate thread.
 ***
 
 ###Options
