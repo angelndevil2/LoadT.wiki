@@ -1,6 +1,6 @@
 Welcome to the LoadT wiki!
 
-currently planning stage. no working code.
+currently planning stage. no working code. just think for now.
 
 ## [[Plan | plan]]
 
@@ -17,22 +17,41 @@ for now
 ###Operation flow
 
 Main : set Options -> LoadManager : prepare test -> perform test -> ProgressViewer and/or ResultViewer -> ResultSaver
+
 ***
 
 ### [[LoadManager]]
 
-Interface for real engine(eg.JMeter).
+Interface for real engine(eg.JMeter), can have multiple ProgressViewers & mutiple ResultViewers.
 
 ***
-### [[ProgressViewer]]
 
-***
 ### [[ResultViewer]]
 
-***
-### [[ResultSaver]]
+Interface for real result viewer, can have multiple ResultSavers
 
 ***
+
+### [[ProgressViewer]]
+
+Interface for real progress viewer, can be progress percentage viewer or n/N type viewer.
+This might not be real viewer, just return value for other use.
+Considered for web front end.
+
+***
+
+### [[ResultViewer]]
+
+Simple console viewer is considered.
+
+***
+
+### [[ResultSaver]]
+
+Local file, remote server (for distributed testing), db.
+
+***
+
 ###Options
 
 * [[HTTP options| HttpOptions]]
