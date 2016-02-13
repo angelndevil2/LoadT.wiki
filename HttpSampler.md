@@ -2,3 +2,4 @@
 * domain
 * port
 * path
+* method
