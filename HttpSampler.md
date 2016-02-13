@@ -1,3 +1,3 @@
 * domain
 * port
-* page
+* uri
