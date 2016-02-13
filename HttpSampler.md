@@ -1,4 +1,4 @@
 * name
 * domain
 * port
-* uri
+* path
