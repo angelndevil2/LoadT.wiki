@@ -30,6 +30,14 @@ For several sort of real engines, [[LoadManagerType]] is needed.
 
 ***
 
+### [[ResultCollecor]]
+
+***
+
+### [[ResultListener]]
+
+***
+
 ### [[ResultViewer]]
 
 Interface for real result viewer, can have multiple ResultSavers.
