@@ -51,14 +51,13 @@ This has ResultListener list, When sampling data occurred, call ResultListener's
 
 Interface for real result viewer, can have multiple ResultSavers.
 Simple console viewer is being considered.
-For several sort of viewers, [[ResultViewerType]] is needed.
+
 ***
 
 ### [[ProgressViewer]]
 
 Interface for real progress viewer, can be progress percentage viewer or n/N type viewer.
 This might not be real viewer, just return value for other use(eg. web front end).
-For several sort of viewers, [[ProgressViewerType]] is needed.
 
 ***
 
