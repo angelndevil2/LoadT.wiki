@@ -32,9 +32,15 @@ For several sort of real engines, [[LoadManagerType]] is needed.
 
 ### [[ResultCollecor]]
 
+This has ResultListener list, When sampling data occurred, call ResultListener's sampleOccurred.
+
 ***
 
 ### [[ResultListener]]
+
+* ResultViewer
+* ProgressViewer
+* ResultSaver
 
 ***
 
