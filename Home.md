@@ -79,7 +79,7 @@ These are stored in [[Context]]
 * LoopCount, dafault 1
 * [[Save options| SaveOptions]], default no savers
 * Progress and/or Result Viewer type, default no viewers
-* [[ResultCollectingType]]
+* [[ResultType]]
     * every sample
     * statistical, default
 
