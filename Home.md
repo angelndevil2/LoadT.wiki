@@ -44,6 +44,7 @@ This has ResultListener list, When sampling data occurred, call ResultListener's
 * [[ResultType]]
     * every sample
     * statistical, default
+
 ***
 
 ### [[ResultViewer]]
