@@ -41,7 +41,9 @@ This has ResultListener list, When sampling data occurred, call ResultListener's
 * ResultViewer
 * ProgressViewer
 * ResultSaver
-
+* [[ResultType]]
+    * every sample
+    * statistical, default
 ***
 
 ### [[ResultViewer]]
@@ -79,9 +81,6 @@ These are stored in [[Context]]
 * LoopCount, dafault 1
 * [[Save options| SaveOptions]], default no savers
 * Progress and/or Result Viewer type, default no viewers
-* [[ResultType]]
-    * every sample
-    * statistical, default
 
 ***
 
