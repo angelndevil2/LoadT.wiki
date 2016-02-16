@@ -70,6 +70,7 @@ Local file, remote server (for distributed testing), db. For several sort of sav
 ### [[Calculator]]
 
 For statistical data calculation. May be CPU-intensive, separate thread.
+Calculated result will be sent to listeners([[ResultViewers]]
 
 ***
 
