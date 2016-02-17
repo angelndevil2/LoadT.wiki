@@ -21,6 +21,8 @@ One LoadT can have only one LoadManager instance.
 
 Main : set Options -> LoadManager : prepare test -> perform test -> ProgressViewer [and/or ResultViewer] -> Calculator -> [StatisticResultViewer]-> ResultSaver
 
+* separated thread([[Calculator]], [[SystemInfoCollector]], [[ResultSaver]]) start in prepareTest()
+
 ***
 
 ### [[LoadManager]]
