@@ -21,7 +21,8 @@ One LoadT can have only one LoadManager instance.
 
 Main : set Options -> LoadManager : prepare test -> perform test -> ProgressViewer [and/or ResultViewer] -> Calculator -> [StatisticResultViewer]-> ResultSaver
 
-* separated thread([[Calculator]], [[SystemInfoCollector]], [[ResultSaver]]) start in prepareTest()
+* separated thread([[Calculator]], [[ResultSaver]]) start in prepareTest(), which means these can access LoadManger Context.
+* [[SystemInfoCollector]] runs in global context.
 
 ***
 
