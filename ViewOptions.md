@@ -1,0 +1,1 @@
+* view interval in millis
