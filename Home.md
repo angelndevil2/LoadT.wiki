@@ -79,12 +79,16 @@ Calculated result will be sent to listeners([[ResultViewer]])
 
 ###Options
 
-These are stored in [[Context]]
+These are stored in LoadManager's [[Context]]
 
 * [[HTTP options| HttpOptions]]
 * LoopCount, dafault 1
-* [[Save options| SaveOptions]], default no savers
 * Progress and/or Result Viewer type, default no viewers
+
+These are stored in Global [[Context]]
+* [[Save options| SaveOptions]], default no savers
+* [[View options | ViewOptions]], default no viewers
+
 
 ***
 
