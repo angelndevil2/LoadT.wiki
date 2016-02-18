@@ -99,6 +99,8 @@ These are stored in Global [[Context]]
 
     need calculating and storage for calculated result.
 
+***
+
 ### [[WebFrontEnd | Web front end]]
 
 * Restful
