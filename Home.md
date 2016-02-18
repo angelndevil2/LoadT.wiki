@@ -98,4 +98,8 @@ These are stored in Global [[Context]]
 * statistic data ([[data fields | StatisticData]])
 
     need calculating and storage for calculated result.
-        
+
+### [[WebFrontEnd | Web front end]]
+
+* Restful
+* return JSON
